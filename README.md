@@ -344,7 +344,7 @@ Die elektrischen Anschlüsse sind stromlos zu schalten = Ausschalten aller Siche
 
 </div>
 <div class="flex-child-2 center">
-![nachdenkender_Malerlehrling](assets/images/arschidegt.jpg "[_Quelle: Freepik_](https://www.freepik.com/free-photo/front-view-young-man-thinking-with-copy-space_6349578.htm)")<!-- style="max-width: 350px; width: 100%; margin-left: 20px; margin-top:30px;" -->
+![Junger Mann mit Schutzhelm und Handschuhen hält Baupläne und berührt nachdenklich mit einem Stift seine Schläfe.](assets/images/arschidegt.jpg "Junger Mann mit Schutzhelm, Handschuhen und Bauplänen in nachdenklicher Pose. Bild von [freepik via Magnific](https://www.magnific.com/free-photo/front-view-young-man-thinking-with-copy-space_6349578.htm), Free Photo.")<!-- style="max-width: 350px; width: 100%; margin-left: 20px; margin-top:30px;" -->
 
 </div>
 </section>
